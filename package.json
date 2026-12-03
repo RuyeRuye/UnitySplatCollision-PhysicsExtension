@@ -1,0 +1,16 @@
+{
+  "name": "io.github.ruyeruye.splat-collision.unity-physics",
+  "displayName": "Splat Collision Unity Physics Extension",
+  "version": "0.3.0",
+  "unity": "6000.3",
+  "author": {
+    "name": "Ruye",
+    "url": "https://github.com/RuyeRuye"
+  },
+  "description": "Optional Unity Physics extension for Splat Collision: a PhysicsScene environment backend, not automatic Rigidbody response to SVOs.",
+  "dependencies": {
+    "io.github.ruyeruye.splat-collision": "0.3.0",
+    "com.unity.modules.physics": "1.0.0"
+  },
+  "license": "MIT"
+}

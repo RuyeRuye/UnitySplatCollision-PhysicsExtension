@@ -1,0 +1,8 @@
+{
+  "name": "SplatCollision.UnityPhysics",
+  "rootNamespace": "SplatCollision.UnityPhysics",
+  "references": [
+    "SplatCollision.Core",
+    "SplatCollision.Unity"
+  ]
+}
